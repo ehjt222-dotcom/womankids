@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ehjt222-dotcom.github.io/yeogwang-now/sitemap.xml
