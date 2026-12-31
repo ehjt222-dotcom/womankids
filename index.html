@@ -5,9 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>국공립 여성의광장어린이집 | 다름이 어우러져 함께 자라는 곳</title>
 <meta name="description" content="인천 연수구 동춘동 국공립 여성의광장어린이집. 다름이 어우러져 함께 자라는 곳, 한 아이의 속도를 끝까지 기다립니다. 만 0세부터 만 5세까지 6개 반, 장애아 통합 지정 어린이집.">
-<meta name="theme-color" content="#FBF8F1">
+<meta name="theme-color" content="#26332C">
 <link rel="canonical" href="https://ehjt222-dotcom.github.io/yeogwang-now/">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="assets/building-1600.webp" type="image/webp">
 <script>document.documentElement.classList.add('js');</script>
 
 <!-- Open Graph -->
@@ -29,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://cdn.jsdelivr.net">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="styles.css">
 
@@ -59,273 +60,353 @@
 </head>
 <body>
 
-<a class="skip-link" href="#main">본문으로 건너뛰기</a>
+<a class="skip-link" href="#begin">본문으로 건너뛰기</a>
 
-<header class="site-header" id="top">
-  <div class="header-inner">
-    <a class="brand" href="#top" aria-label="여성의광장어린이집 맨 위로">
-      <span class="brand-mark" aria-hidden="true">
-        <svg viewBox="0 0 40 40" width="34" height="34" fill="none">
-          <circle cx="20" cy="20" r="6.2" fill="#C46F4B"/>
-          <g stroke="#233E33" stroke-width="1.7" stroke-linecap="round">
-            <path d="M20 5.5v4.2M20 30.3v4.2M5.5 20h4.2M30.3 20h4.2M9.8 9.8l3 3M27.2 27.2l3 3M30.2 9.8l-3 3M12.8 27.2l-3 3"/>
-          </g>
-        </svg>
-      </span>
-      <span class="brand-text">
-        <span class="brand-kicker">국공립</span>
-        <span class="brand-name">여성의광장어린이집</span>
-      </span>
-    </a>
-
-    <nav class="nav" id="nav" aria-label="주요 메뉴">
-      <a href="#philosophy">철학</a>
-      <a href="#space">공간</a>
-      <a href="#letter">원장 인사</a>
-      <a href="#experience">경험</a>
-      <a href="#day">하루</a>
-      <a href="#faq">FAQ</a>
-      <a href="#visit">오시는 길</a>
-    </nav>
-
-    <div class="header-actions">
-      <a class="header-phone" href="tel:0328196077" aria-label="전화 상담 032-819-6077">
-        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M6.4 3.8h3l1.5 3.6-2 1.4a10.5 10.5 0 0 0 5.3 5.3l1.4-2 3.6 1.5v3a1.9 1.9 0 0 1-2.1 1.9C10.4 18.1 5.9 13.6 4.5 5.9A1.9 1.9 0 0 1 6.4 3.8Z"/>
-        </svg>
-        <span>032-819-6077</span>
-      </a>
-      <button class="nav-toggle" id="navToggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="메뉴 열기">
-        <span></span><span></span>
-      </button>
-    </div>
-  </div>
+<!-- ============ MOBILE SLIM BAR ============ -->
+<header class="mbar" id="mbar">
+  <a class="mbar-brand" href="#intro">여성의광장어린이집</a>
+  <button class="mbar-menu" id="menuBtn" type="button" aria-controls="drawer" aria-expanded="false" aria-label="목차 열기">
+    <span></span><span></span>
+  </button>
 </header>
+
+<!-- ============ MOBILE DRAWER ============ -->
+<div class="drawer" id="drawer" aria-hidden="true">
+  <nav class="drawer-nav" aria-label="목차">
+    <p class="drawer-kicker">INDEX</p>
+    <ol>
+      <li><a href="#begin" data-chap="0"><span class="n">01</span><span class="t">처음</span></a></li>
+      <li><a href="#philosophy" data-chap="1"><span class="n">02</span><span class="t">철학</span></a></li>
+      <li><a href="#space" data-chap="2"><span class="n">03</span><span class="t">공간</span></a></li>
+      <li><a href="#letter" data-chap="3"><span class="n">04</span><span class="t">원장 인사</span></a></li>
+      <li><a href="#experience" data-chap="4"><span class="n">05</span><span class="t">경험</span></a></li>
+      <li><a href="#day" data-chap="5"><span class="n">06</span><span class="t">하루</span></a></li>
+      <li><a href="#faq" data-chap="6"><span class="n">07</span><span class="t">FAQ</span></a></li>
+      <li><a href="#visit" data-chap="7"><span class="n">08</span><span class="t">입소 안내</span></a></li>
+    </ol>
+  </nav>
+  <div class="drawer-foot">
+    <p class="drawer-k">국공립 여성의광장어린이집</p>
+    <a class="drawer-phone" href="tel:0328196077">032-819-6077</a>
+    <p class="drawer-addr">인천광역시 연수구 앵고개로 183 (동춘동)</p>
+  </div>
+</div>
 
 <main id="main">
 
-  <!-- ============ HERO ============ -->
-  <section class="hero" aria-label="여광 소개">
-    <div class="hero-inner">
-      <p class="eyebrow reveal">A PLACE TO GROW TOGETHER · <span class="nowrap">인천 연수구 동춘동</span></p>
-      <h1 class="hero-title reveal">
-        <span>다름이 어우러져</span>
-        <span>함께 자라는 곳</span>
-      </h1>
-      <p class="hero-lead reveal">한 아이의 속도를 끝까지 기다립니다.</p>
-      <p class="hero-note reveal">국공립 여성의광장어린이집 · 장애아 통합 지정 제2023-2호<br>만 0세부터 만 5세까지, 여섯 개의 반이 함께합니다.</p>
-
-      <div class="hero-cta reveal">
-        <a class="btn btn-primary" href="tel:0328196077">
-          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.4 3.8h3l1.5 3.6-2 1.4a10.5 10.5 0 0 0 5.3 5.3l1.4-2 3.6 1.5v3a1.9 1.9 0 0 1-2.1 1.9C10.4 18.1 5.9 13.6 4.5 5.9A1.9 1.9 0 0 1 6.4 3.8Z"/></svg>
-          전화 상담
-        </a>
-        <a class="btn btn-line" href="#visit">오시는 길</a>
-        <a class="btn btn-line" href="https://www.instagram.com/womankids_ys/" target="_blank" rel="noopener">인스타그램 <span class="arrow" aria-hidden="true">↗</span></a>
-        <a class="btn btn-line" href="https://www.childcare.go.kr/" target="_blank" rel="noopener">아이사랑 등록대기 <span class="arrow" aria-hidden="true">↗</span></a>
-      </div>
-    </div>
-    <div class="hero-photo" aria-hidden="true">
+  <!-- ============ CINEMATIC INTRO ============ -->
+  <section class="intro" id="intro" aria-label="여광 소개">
+    <div class="intro-bg" aria-hidden="true">
       <picture>
         <source srcset="assets/building-1600.webp" type="image/webp">
         <img src="assets/building.jpg" alt="" width="1672" height="941" fetchpriority="high" decoding="async">
       </picture>
     </div>
-    <a class="hero-scroll" href="#philosophy" aria-label="아래로 내려가기">
-      <span>SCROLL</span>
+    <div class="intro-veil" aria-hidden="true"></div>
+    <div class="intro-grid" aria-hidden="true"></div>
+    <div class="intro-grain" aria-hidden="true"></div>
+    <div class="intro-frame" aria-hidden="true"></div>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span class="m-item m-en">Grow</span><span class="m-star">✦</span>
+          <span class="m-item m-ko">다름이 어우러져 함께 자라는 곳</span><span class="m-star">✦</span>
+          <span class="m-item m-en">Wait</span><span class="m-star">✦</span>
+          <span class="m-item m-ko">한 아이의 속도를 끝까지 기다립니다</span><span class="m-star">✦</span>
+          <span class="m-item m-en">Respect</span><span class="m-star">✦</span>
+          <span class="m-item m-ko">국공립 여성의광장어린이집</span><span class="m-star">✦</span>
+          <span class="m-item m-en">Play</span><span class="m-star">✦</span>
+          <span class="m-item m-ko">인천 연수구 동춘동</span><span class="m-star">✦</span>
+        </div>
+        <div class="marquee-group">
+          <span class="m-item m-en">Grow</span><span class="m-star">✦</span>
+          <span class="m-item m-ko">다름이 어우러져 함께 자라는 곳</span><span class="m-star">✦</span>
+          <span class="m-item m-en">Wait</span><span class="m-star">✦</span>
+          <span class="m-item m-ko">한 아이의 속도를 끝까지 기다립니다</span><span class="m-star">✦</span>
+          <span class="m-item m-en">Respect</span><span class="m-star">✦</span>
+          <span class="m-item m-ko">국공립 여성의광장어린이집</span><span class="m-star">✦</span>
+          <span class="m-item m-en">Play</span><span class="m-star">✦</span>
+          <span class="m-item m-ko">인천 연수구 동춘동</span><span class="m-star">✦</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="intro-center">
+      <p class="intro-kicker">A Place to Grow Together</p>
+      <h1 class="intro-title">
+        <span>다름이 어우러져</span>
+        <span>함께 자라는 곳</span>
+      </h1>
+      <div class="intro-rule" aria-hidden="true"></div>
+      <p class="intro-sub">국공립 여성의광장어린이집 · 인천 연수구 동춘동</p>
+    </div>
+
+    <a class="intro-scroll" href="#begin" aria-label="아래로 내려가 첫 장 보기">
+      <span class="sc-long">Scroll to Discover</span>
+      <span class="sc-short" aria-hidden="true">Scroll</span>
       <i aria-hidden="true"></i>
     </a>
   </section>
 
-  <!-- ============ PHILOSOPHY ============ -->
-  <section class="section philosophy" id="philosophy">
-    <div class="wrap">
-      <header class="section-head reveal">
-        <p class="eyebrow">OUR PHILOSOPHY · 여광의 세 가지 원칙</p>
-        <h2 class="display">바라보고, 존중하고,<br>기다립니다.</h2>
-        <p class="section-desc">아이를 가르치기 전에 먼저 읽습니다. 여광의 모든 하루는 이 세 가지 태도 위에 놓여 있습니다.</p>
-      </header>
+  <!-- ============ SPLIT : SIDE PANEL + STORY ============ -->
+  <div class="split" id="split">
 
-      <ol class="principles">
-        <li class="principle reveal">
-          <span class="num">01</span>
-          <h3>바라봅니다</h3>
-          <p>아이가 무엇에 머무는지, 어디서 웃고 어디서 주저하는지 먼저 살핍니다. 어른의 정답보다 아이의 시선을 앞에 둡니다.</p>
-        </li>
-        <li class="principle reveal" style="--d:.1s">
-          <span class="num">02</span>
-          <h3>존중합니다</h3>
-          <p>빠른 아이와 느린 아이, 잘하는 아이와 자라나는 아이가 같은 교실에 있습니다. 다름을 고치지 않고 어울리게 합니다.</p>
-        </li>
-        <li class="principle reveal" style="--d:.2s">
-          <span class="num">03</span>
-          <h3>기다립니다</h3>
-          <p>한 걸음 뒤에서, 스스로 해낼 때까지. 한 아이의 속도를 끝까지 기다리는 마음으로 하루를 함께 걷습니다.</p>
-        </li>
-      </ol>
+    <aside class="side" aria-label="섹션 안내">
+      <div class="side-stick">
+        <a class="side-brand" href="#intro">
+          <span class="side-brand-ko">국공립 여성의광장어린이집</span>
+          <span class="side-brand-en">Yeogwang Artbook</span>
+        </a>
 
-      <blockquote class="pull reveal">
-        <p>“다름이 어우러져 함께 자라는 곳.”</p>
-        <cite>국공립 여성의광장어린이집</cite>
-      </blockquote>
-    </div>
-  </section>
-
-  <!-- ============ SPACE ============ -->
-  <section class="section space" id="space">
-    <div class="wrap">
-      <header class="section-head reveal">
-        <p class="eyebrow">SPACES &amp; MOMENTS · 공간과 하루의 장면</p>
-        <h2 class="display">아이가 머무는 곳마다,<br>배움이 있습니다.</h2>
-        <p class="section-desc">동춘동의 나무와 볕을 마주한 마당, 반가운 현관, 그리고 직접 만들고 눈으로 만나는 하루의 장면들.</p>
-      </header>
-
-      <div class="gallery">
-        <figure class="g-item g-item--wide reveal">
-          <div class="g-frame">
-            <img src="assets/album-entrance.jpg" alt="초록색 어닝 아래 주황빛 벽과 노란 버스 모양 현관이 있는 여성의광장어린이집 입구" width="1160" height="870" loading="lazy" decoding="async">
-          </div>
-          <figcaption>
-            <span class="g-idx">01</span>
-            <div>
-              <h3>초록 어닝 아래, 반가운 현관</h3>
-              <p>주황빛 벽과 노란 문이 매일 아침 아이를 가장 먼저 반겨 줍니다.</p>
-            </div>
-          </figcaption>
-        </figure>
-
-        <figure class="g-item reveal" style="--d:.1s">
-          <div class="g-frame">
-            <img src="assets/album-yard.jpg" alt="미끄럼틀과 알록달록한 바닥이 있는 햇살 좋은 바깥마당과 뒤편의 초록 산" width="1000" height="750" loading="lazy" decoding="async">
-          </div>
-          <figcaption>
-            <span class="g-idx">02</span>
-            <div>
-              <h3>볕이 잘 드는 바깥마당</h3>
-              <p>미끄럼틀과 초록 산을 바라보며 몸으로 계절을 만납니다.</p>
-            </div>
-          </figcaption>
-        </figure>
-
-        <figure class="g-item reveal">
-          <div class="g-frame">
-            <img src="assets/album-cooking.jpg" alt="꿀호떡 곰돌이 호호버거 만들기 현수막과 곰돌이 요리사 그림" width="1200" height="900" loading="lazy" decoding="async">
-          </div>
-          <figcaption>
-            <span class="g-idx">03</span>
-            <div>
-              <h3>꼬꼬마 요리사</h3>
-              <p>꿀호떡과 호호버거를 직접 만들어 보고, 맛보는 시간.</p>
-            </div>
-          </figcaption>
-        </figure>
-
-        <figure class="g-item g-item--wide reveal" style="--d:.1s">
-          <div class="g-frame">
-            <img src="assets/fieldtrip-media-art.jpg" alt="시흥아트센터에서 열린 미디어아트전 '거장의 팔레트 빛을 만나다' 전시 포스터" width="1000" height="1000" loading="lazy" decoding="async">
-          </div>
-          <figcaption>
-            <span class="g-idx">04</span>
-            <div>
-              <h3>미술관으로 나들이</h3>
-              <p>시흥아트센터 미디어아트전에서 반 고흐·모네·마티스를 눈으로 만났습니다.</p>
-            </div>
-          </figcaption>
-        </figure>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ LETTER ============ -->
-  <section class="section letter" id="letter">
-    <div class="wrap letter-grid">
-      <aside class="letter-side reveal">
-        <p class="eyebrow light">FROM THE DIRECTOR · 원장 인사말</p>
-        <h2 class="display light">여광이라<br>든든합니다.</h2>
-        <div class="letter-stamp">
-          <img src="assets/yeogwang-mascot-240.webp" alt="해바라기처럼 웃고 있는 여광 캐릭터" width="240" height="240" loading="lazy" decoding="async">
-          <p>여광이의 인사</p>
+        <div class="side-now" aria-live="polite">
+          <p class="side-index"><span class="side-num" id="sideNum">01</span><span class="side-slash">/</span><span class="side-en" id="sideEn">Beginning</span></p>
+          <p class="side-line" id="sideLine">다름이 어우러져<br>함께 자라는 곳</p>
         </div>
-      </aside>
 
-      <article class="letter-body reveal" style="--d:.12s">
-        <p class="letter-open">안녕하세요,<br>국공립 여성의광장어린이집 원장 배희정입니다.</p>
+        <nav class="side-nav" aria-label="목차">
+          <ol>
+            <li><a href="#begin" data-chap="0" class="active" aria-current="true"><span class="n">01</span><span class="t">처음</span></a></li>
+            <li><a href="#philosophy" data-chap="1"><span class="n">02</span><span class="t">철학</span></a></li>
+            <li><a href="#space" data-chap="2"><span class="n">03</span><span class="t">공간</span></a></li>
+            <li><a href="#letter" data-chap="3"><span class="n">04</span><span class="t">원장 인사</span></a></li>
+            <li><a href="#experience" data-chap="4"><span class="n">05</span><span class="t">경험</span></a></li>
+            <li><a href="#day" data-chap="5"><span class="n">06</span><span class="t">하루</span></a></li>
+            <li><a href="#faq" data-chap="6"><span class="n">07</span><span class="t">FAQ</span></a></li>
+            <li><a href="#visit" data-chap="7"><span class="n">08</span><span class="t">입소 안내</span></a></li>
+          </ol>
+        </nav>
 
-        <p>어린이집은 아이가 하루를 보내는 곳이기에, 아이가 편안한 곳이어야 합니다. 여광은 아이가 안심하고 들어와, 자기 속도대로 하루를 만들어 갈 수 있기를 바랍니다.</p>
-
-        <p>우리 원에는 빠른 아이도, 느린 아이도, 조금 다른 방법으로 세상을 만나는 아이도 함께 있습니다. 여광은 그 다름을 나란히 두고 함께 어울리는 연습을 하는 곳입니다. 장애아 통합 지정 어린이집으로서 아이들 하나하나의 속도와 표현을 존중합니다.</p>
-
-        <p>그림책을 읽고, 직접 만들어 보고, 흙과 숲을 만지며 자랍니다. 발표력데이와 독서릴레이처럼 자기 이야기를 꺼내 놓는 시간도, 가족 어울림 한마당처럼 가정과 손잡는 시간도 함께합니다.</p>
-
-        <p>원에서는 매일 알림장으로 아이의 하루를 전합니다. 학기마다 한 번의 정기 상담과 언제든 가능한 수시 상담으로, 부모님과 같은 마음으로 아이를 살펴보겠습니다.</p>
-
-        <p class="letter-close">한 아이의 속도를 끝까지 기다리는 마음으로, 아이와 가정 모두에게 든든한 울타리가 되겠습니다. 여광에 관심 가져 주셔서 진심으로 감사합니다.</p>
-
-        <footer class="signature">
-          <span class="sig-role">국공립 여성의광장어린이집 원장</span>
-          <span class="sig-name">배희정</span>
-        </footer>
-      </article>
-    </div>
-  </section>
-
-  <!-- ============ EXPERIENCE ============ -->
-  <section class="section experience" id="experience">
-    <div class="wrap">
-      <header class="section-head reveal">
-        <p class="eyebrow">YEOGWANG EXPERIENCE · 여광에서의 경험</p>
-        <h2 class="display">매일의 놀이가<br>쌓여 경험이 됩니다.</h2>
-        <p class="section-desc">여광의 교육은 아이가 먼저 말을 걸고, 손을 뻗고, 물음을 이어 가는 데서 시작합니다.</p>
-      </header>
-
-      <div class="exp-grid">
-        <article class="exp-card reveal">
-          <span class="exp-num">01</span>
-          <h3>그림책 문해력 · 발표력 · 리더십</h3>
-          <p>매일 그림책을 함께 읽고, 느낀 것을 말로 펼칩니다. 독서릴레이와 발표력데이, 도전골든벨이 아이의 목소리에 힘을 실어 줍니다.</p>
-        </article>
-        <article class="exp-card reveal" style="--d:.08s">
-          <span class="exp-num">02</span>
-          <h3>아동존중 · 인권 프로그램</h3>
-          <p>아이의 선택과 감정을 있는 그대로 존중합니다. 장애인식개선활동으로 서로 다른 우리를 자연스럽게 이해합니다.</p>
-        </article>
-        <article class="exp-card reveal" style="--d:.16s">
-          <span class="exp-num">03</span>
-          <h3>꼬꼬마 농부 · 꼬꼬마 요리사</h3>
-          <p>흙을 만지고 씨앗을 심어 기르며, 직접 요리하고 맛봅니다. 손끝에서 익히는 감각이 오래 남는 배움이 됩니다.</p>
-        </article>
-        <article class="exp-card reveal" style="--d:.24s">
-          <span class="exp-num">04</span>
-          <h3>숲 체험 · 현장학습</h3>
-          <p>바깥에서 계절을 온몸으로 만나고, 미술관과 공연장으로 나가 세상을 넓힙니다.</p>
-        </article>
+        <div class="side-foot">
+          <a class="side-visit" href="#visit">방문 안내 <span aria-hidden="true">↗</span></a>
+          <a class="side-phone" href="tel:0328196077">032-819-6077</a>
+          <p class="side-hours">평일 07:30 ~ 19:30 · 연수구 동춘동</p>
+        </div>
       </div>
+    </aside>
 
-      <div class="tags-board reveal">
-        <div class="tags-row">
-          <div class="tags-label">
-            <span class="eyebrow">SPECIAL CLASSES</span>
-            <h3>특별활동 <small>8종</small></h3>
+    <div class="story">
+
+      <!-- ============ 01 BEGINNING ============ -->
+      <section class="chap chap--begin" id="begin" data-title="다름이 어우러져 함께 자라는 곳">
+        <header class="chap-head reveal">
+          <p class="kicker"><span class="k-no">01</span><span class="k-sep">/</span><span class="k-en">Beginning</span></p>
+          <h2 class="chap-title">다름이 어우러져<br>함께 자라는 곳</h2>
+          <p class="chap-lead">한 아이의 속도를 끝까지 기다립니다. 빠른 아이와 느린 아이, 조금 다른 방법으로 세상을 만나는 아이가 같은 곳에서 함께 자랍니다.</p>
+        </header>
+
+        <div class="prose reveal">
+          <p>여광은 인천 연수구 동춘동에 자리한 국공립 어린이집입니다. 만 0세부터 만 5세까지 여섯 개의 반이 함께하며, 장애아 통합 지정 어린이집으로서 아이들 하나하나의 속도와 표현을 존중합니다.</p>
+        </div>
+
+        <dl class="colophon reveal">
+          <div><dt>이름</dt><dd>국공립 여성의광장어린이집</dd></div>
+          <div><dt>지정</dt><dd>장애아 통합 지정 제2023-2호</dd></div>
+          <div><dt>원장</dt><dd>배희정</dd></div>
+          <div><dt>자리</dt><dd>인천광역시 연수구 앵고개로 183 <span>(동춘동)</span></dd></div>
+          <div><dt>운영 시간</dt><dd>평일 07:30 ~ 19:30 <span>기본보육 09:00~16:00 · 연장보육 16:00~19:30</span></dd></div>
+          <div><dt>여섯 개의 반</dt><dd>씨앗 · 새싹 · 나무 · 꽃잎 · 열매 · 장애통합 <span>만 0세 ~ 만 5세</span></dd></div>
+          <div><dt>등하원</dt><dd>도보 등하원 <span>통학차량 미운행</span></dd></div>
+        </dl>
+      </section>
+
+      <!-- ============ 02 PHILOSOPHY ============ -->
+      <section class="chap chap--philosophy" id="philosophy" data-title="바라보고, 존중하고, 기다립니다">
+        <header class="chap-head reveal">
+          <p class="kicker"><span class="k-no">02</span><span class="k-sep">/</span><span class="k-en">Philosophy</span></p>
+          <h2 class="chap-title">바라보고, 존중하고,<br>기다립니다.</h2>
+          <p class="chap-lead">아이를 가르치기 전에 먼저 읽습니다. 여광의 모든 하루는 이 세 가지 태도 위에 놓여 있습니다.</p>
+        </header>
+
+        <ol class="creed">
+          <li class="reveal">
+            <span class="creed-no">01</span>
+            <div>
+              <h3>바라봅니다</h3>
+              <p>아이가 무엇에 머무는지, 어디서 웃고 어디서 주저하는지 먼저 살핍니다. 어른의 정답보다 아이의 시선을 앞에 둡니다.</p>
+            </div>
+          </li>
+          <li class="reveal" style="--d:.08s">
+            <span class="creed-no">02</span>
+            <div>
+              <h3>존중합니다</h3>
+              <p>빠른 아이와 느린 아이, 잘하는 아이와 자라나는 아이가 같은 교실에 있습니다. 다름을 고치지 않고 어울리게 합니다.</p>
+            </div>
+          </li>
+          <li class="reveal" style="--d:.16s">
+            <span class="creed-no">03</span>
+            <div>
+              <h3>기다립니다</h3>
+              <p>한 걸음 뒤에서, 스스로 해낼 때까지. 한 아이의 속도를 끝까지 기다리는 마음으로 하루를 함께 걷습니다.</p>
+            </div>
+          </li>
+        </ol>
+
+        <blockquote class="pull reveal">
+          <p>“다름이 어우러져 함께 자라는 곳.”</p>
+          <cite>국공립 여성의광장어린이집</cite>
+        </blockquote>
+      </section>
+
+      <!-- ============ 03 SPACE ============ -->
+      <section class="chap chap--space" id="space" data-title="아이가 머무는 곳마다 배움이 있습니다">
+        <header class="chap-head reveal">
+          <p class="kicker"><span class="k-no">03</span><span class="k-sep">/</span><span class="k-en">Space &amp; Moments</span></p>
+          <h2 class="chap-title">아이가 머무는 곳마다,<br>배움이 있습니다.</h2>
+          <p class="chap-lead">동춘동의 나무와 볕을 마주한 마당, 반가운 현관, 그리고 직접 만들고 눈으로 만나는 하루의 장면들.</p>
+        </header>
+
+        <div class="gallery">
+          <figure class="g-item g-bleed reveal">
+            <div class="g-frame">
+              <img src="assets/album-entrance.jpg" alt="초록색 어닝 아래 주황빛 벽과 노란 버스 모양 현관이 있는 여성의광장어린이집 입구" width="1160" height="870" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="g-cap">
+              <span class="g-no">01</span>
+              <div>
+                <h3>초록 어닝 아래, 반가운 현관</h3>
+                <p>주황빛 벽과 노란 문이 매일 아침 아이를 가장 먼저 반겨 줍니다.</p>
+              </div>
+            </figcaption>
+          </figure>
+
+          <figure class="g-item g-half reveal">
+            <div class="g-frame">
+              <img src="assets/album-yard.jpg" alt="미끄럼틀과 알록달록한 바닥이 있는 햇살 좋은 바깥마당과 뒤편의 초록 산" width="1000" height="750" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="g-cap">
+              <span class="g-no">02</span>
+              <div>
+                <h3>볕이 잘 드는 바깥마당</h3>
+                <p>미끄럼틀과 초록 산을 바라보며 몸으로 계절을 만납니다.</p>
+              </div>
+            </figcaption>
+          </figure>
+
+          <figure class="g-item g-half g-drop reveal" style="--d:.1s">
+            <div class="g-frame">
+              <img src="assets/album-cooking.jpg" alt="꿀호떡 곰돌이 호호버거 만들기 현수막과 곰돌이 요리사 그림" width="1200" height="900" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="g-cap">
+              <span class="g-no">03</span>
+              <div>
+                <h3>꼬꼬마 요리사</h3>
+                <p>꿀호떡과 호호버거를 직접 만들어 보고, 맛보는 시간.</p>
+              </div>
+            </figcaption>
+          </figure>
+
+          <figure class="g-item g-square reveal">
+            <div class="g-frame">
+              <img src="assets/fieldtrip-media-art.jpg" alt="시흥아트센터에서 열린 미디어아트전 '거장의 팔레트 빛을 만나다' 전시 포스터" width="1000" height="1000" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="g-cap">
+              <span class="g-no">04</span>
+              <div>
+                <h3>미술관으로 나들이</h3>
+                <p>시흥아트센터 미디어아트전에서 반 고흐·모네·마티스를 눈으로 만났습니다.</p>
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ============ 04 FROM THE DIRECTOR ============ -->
+      <section class="chap chap--letter" id="letter" data-title="여광이라 든든합니다">
+        <div class="letter-panel">
+          <div class="letter-grain" aria-hidden="true"></div>
+          <header class="chap-head reveal">
+            <p class="kicker kicker--light"><span class="k-no">04</span><span class="k-sep">/</span><span class="k-en">From the Director</span></p>
+            <h2 class="chap-title">여광이라<br>든든합니다.</h2>
+          </header>
+
+          <article class="letter-body reveal" style="--d:.1s">
+            <p class="letter-open">안녕하세요,<br>국공립 여성의광장어린이집 원장 배희정입니다.</p>
+
+            <p>어린이집은 아이가 하루를 보내는 곳이기에, 아이가 편안한 곳이어야 합니다. 여광은 아이가 안심하고 들어와, 자기 속도대로 하루를 만들어 갈 수 있기를 바랍니다.</p>
+
+            <p>우리 원에는 빠른 아이도, 느린 아이도, 조금 다른 방법으로 세상을 만나는 아이도 함께 있습니다. 여광은 그 다름을 나란히 두고 함께 어울리는 연습을 하는 곳입니다. 장애아 통합 지정 어린이집으로서 아이들 하나하나의 속도와 표현을 존중합니다.</p>
+
+            <p>그림책을 읽고, 직접 만들어 보고, 흙과 숲을 만지며 자랍니다. 발표력데이와 독서릴레이처럼 자기 이야기를 꺼내 놓는 시간도, 가족 어울림 한마당처럼 가정과 손잡는 시간도 함께합니다.</p>
+
+            <p>원에서는 매일 알림장으로 아이의 하루를 전합니다. 학기마다 한 번의 정기 상담과 언제든 가능한 수시 상담으로, 부모님과 같은 마음으로 아이를 살펴보겠습니다.</p>
+
+            <p class="letter-close">한 아이의 속도를 끝까지 기다리는 마음으로, 아이와 가정 모두에게 든든한 울타리가 되겠습니다. 여광에 관심 가져 주셔서 진심으로 감사합니다.</p>
+
+            <footer class="signature">
+              <img src="assets/yeogwang-mascot-240.webp" alt="해바라기처럼 웃고 있는 여광 캐릭터" width="240" height="240" loading="lazy" decoding="async">
+              <div>
+                <span class="sig-role">국공립 여성의광장어린이집 원장</span>
+                <span class="sig-name">배희정</span>
+              </div>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============ 05 EXPERIENCE ============ -->
+      <section class="chap chap--experience" id="experience" data-title="매일의 놀이가 쌓여 경험이 됩니다">
+        <header class="chap-head reveal">
+          <p class="kicker"><span class="k-no">05</span><span class="k-sep">/</span><span class="k-en">Experience</span></p>
+          <h2 class="chap-title">매일의 놀이가<br>쌓여 경험이 됩니다.</h2>
+          <p class="chap-lead">여광의 교육은 아이가 먼저 말을 걸고, 손을 뻗고, 물음을 이어 가는 데서 시작합니다.</p>
+        </header>
+
+        <ol class="creed creed--exp">
+          <li class="reveal">
+            <span class="creed-no">01</span>
+            <div>
+              <h3>그림책 문해력 · 발표력 · 리더십</h3>
+              <p>매일 그림책을 함께 읽고, 느낀 것을 말로 펼칩니다. 독서릴레이와 발표력데이, 도전골든벨이 아이의 목소리에 힘을 실어 줍니다.</p>
+            </div>
+          </li>
+          <li class="reveal" style="--d:.06s">
+            <span class="creed-no">02</span>
+            <div>
+              <h3>아동존중 · 인권 프로그램</h3>
+              <p>아이의 선택과 감정을 있는 그대로 존중합니다. 장애인식개선활동으로 서로 다른 우리를 자연스럽게 이해합니다.</p>
+            </div>
+          </li>
+          <li class="reveal" style="--d:.12s">
+            <span class="creed-no">03</span>
+            <div>
+              <h3>꼬꼬마 농부 · 꼬꼬마 요리사</h3>
+              <p>흙을 만지고 씨앗을 심어 기르며, 직접 요리하고 맛봅니다. 손끝에서 익히는 감각이 오래 남는 배움이 됩니다.</p>
+            </div>
+          </li>
+          <li class="reveal" style="--d:.18s">
+            <span class="creed-no">04</span>
+            <div>
+              <h3>숲 체험 · 현장학습</h3>
+              <p>바깥에서 계절을 온몸으로 만나고, 미술관과 공연장으로 나가 세상을 넓힙니다.</p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="spec reveal">
+          <div class="spec-head">
+            <h3>특별활동</h3>
+            <span class="spec-count">8종</span>
           </div>
-          <ul class="tag-list">
-            <li>오감 <small>새싹·나무</small></li>
-            <li>체육 <small>전 연령</small></li>
-            <li>영어 <small>나무·꽃잎·열매</small></li>
-            <li>키즈발레 <small>새싹·나무</small></li>
-            <li>키즈댄스 <small>꽃잎·열매</small></li>
-            <li>창의력블럭 <small>꽃잎·열매</small></li>
-            <li>오르프 <small>꽃잎</small></li>
-            <li>피아노 <small>열매</small></li>
+          <ul class="spec-list">
+            <li><span>오감</span><span class="age">새싹 · 나무</span></li>
+            <li><span>체육</span><span class="age">전 연령</span></li>
+            <li><span>영어</span><span class="age">나무 · 꽃잎 · 열매</span></li>
+            <li><span>키즈발레</span><span class="age">새싹 · 나무</span></li>
+            <li><span>키즈댄스</span><span class="age">꽃잎 · 열매</span></li>
+            <li><span>창의력블럭</span><span class="age">꽃잎 · 열매</span></li>
+            <li><span>오르프</span><span class="age">꽃잎</span></li>
+            <li><span>피아노</span><span class="age">열매</span></li>
           </ul>
-          <p class="tags-note">특화수업 · 승마 · 스케이트 <small>열매반</small></p>
+          <p class="spec-note">특화수업 · <b>승마 · 스케이트</b> <small>열매반</small></p>
         </div>
 
-        <div class="tags-row">
-          <div class="tags-label">
-            <span class="eyebrow">SIGNATURE ACTIVITIES</span>
-            <h3>특화활동 <small>10종</small></h3>
+        <div class="spec reveal">
+          <div class="spec-head">
+            <h3>특화활동</h3>
+            <span class="spec-count">10종</span>
           </div>
-          <ul class="tag-list tag-list--activities">
+          <ul class="spec-inline">
             <li>현장학습</li>
             <li>열린어린이집</li>
             <li>발표력데이</li>
@@ -338,47 +419,44 @@
             <li>수료 · 졸업 발표회</li>
           </ul>
         </div>
-      </div>
-    </div>
-  </section>
+      </section>
 
-  <!-- ============ DAY ============ -->
-  <section class="section day" id="day">
-    <div class="wrap">
-      <header class="section-head reveal">
-        <p class="eyebrow">A DAY AT YEOGWANG · 하루의 흐름</p>
-        <h2 class="display">놀이와 쉼이<br>이어지는 하루</h2>
-        <div class="hours-strip">
-          <span><b>운영시간</b> 평일 07:30~19:30</span>
-          <span><b>기본보육</b> 09:00~16:00</span>
-          <span><b>연장보육</b> 16:00~19:30</span>
-        </div>
-      </header>
+      <!-- ============ 06 A DAY ============ -->
+      <section class="chap chap--day" id="day" data-title="놀이와 쉼이 이어지는 하루">
+        <header class="chap-head reveal">
+          <p class="kicker"><span class="k-no">06</span><span class="k-sep">/</span><span class="k-en">A Day at Yeogwang</span></p>
+          <h2 class="chap-title">놀이와 쉼이<br>이어지는 하루</h2>
+        </header>
 
-      <div class="day-layout">
+        <dl class="hours reveal">
+          <div><dt>운영시간</dt><dd>평일 07:30 ~ 19:30</dd></div>
+          <div><dt>기본보육</dt><dd>09:00 ~ 16:00</dd></div>
+          <div><dt>연장보육</dt><dd>16:00 ~ 19:30</dd></div>
+        </dl>
+
         <ol class="timeline">
-          <li class="tl-item reveal">
+          <li class="tl reveal">
             <span class="tl-time">07:30 ~ 09:00</span>
             <div class="tl-body">
               <h3>등원 · 아침 통합보육</h3>
               <p>반가운 얼굴로 하루를 엽니다. 연령이 어우러진 아침 통합보육으로 아이가 천천히 몸을 깨웁니다.</p>
             </div>
           </li>
-          <li class="tl-item reveal" style="--d:.06s">
+          <li class="tl reveal" style="--d:.06s">
             <span class="tl-time">09:00 ~ 16:00</span>
             <div class="tl-body">
               <h3>기본보육</h3>
               <p>연령별 놀이와 바깥놀이, 오전·오후 간식, 그리고 따뜻한 점심이 이어집니다.</p>
             </div>
           </li>
-          <li class="tl-item reveal" style="--d:.12s">
+          <li class="tl reveal" style="--d:.12s">
             <span class="tl-time">13:00 ~ 15:00</span>
             <div class="tl-body">
               <h3>영아반 낮잠 · 개별 휴식</h3>
               <p>아이마다 다른 잠의 리듬을 살피며, 포근하게 쉴 수 있도록 곁을 지킵니다.</p>
             </div>
           </li>
-          <li class="tl-item reveal" style="--d:.18s">
+          <li class="tl reveal" style="--d:.18s">
             <span class="tl-time">16:00 ~ 19:30</span>
             <div class="tl-body">
               <h3>연장 · 통합보육 및 순차 귀가</h3>
@@ -387,9 +465,11 @@
           </li>
         </ol>
 
-        <aside class="classes reveal" aria-labelledby="classesTitle">
-          <h3 id="classesTitle">여섯 개의 반</h3>
-          <p class="classes-sub">교사 한 명이 함께하는 아이의 수</p>
+        <div class="classes reveal">
+          <div class="sub-head">
+            <h3>여섯 개의 반</h3>
+            <span>교사 한 명이 함께하는 아이의 수</span>
+          </div>
           <ul class="class-list">
             <li><span class="c-name">씨앗반</span><span class="c-age">만 0세</span><span class="c-ratio">3명</span></li>
             <li><span class="c-name">새싹반</span><span class="c-age">만 1세</span><span class="c-ratio">5명</span></li>
@@ -398,251 +478,195 @@
             <li><span class="c-name">열매반</span><span class="c-age">만 4·5세 혼합</span><span class="c-ratio">10명</span></li>
             <li><span class="c-name">장애통합반</span><span class="c-age">통합 지정</span><span class="c-ratio">3명</span></li>
           </ul>
-          <p class="classes-foot">* 2026-11-28 안내 기준</p>
-        </aside>
-      </div>
-
-      <!-- Adaptation -->
-      <div class="adapt reveal" id="adapt">
-        <div class="adapt-head">
-          <p class="eyebrow">3 WEEKS · 5 STEPS · 신입원아 적응</p>
-          <h3 class="display small">처음의 설렘을,<br>아이의 속도로.</h3>
-          <p>적응은 3주, 다섯 단계로 천천히 이어집니다. 아이가 힘들어하면 그 단계에 더 머물러도 괜찮습니다. 되돌아가는 것은 후퇴가 아니라, 아이에게 맞는 속도를 찾는 일입니다.</p>
+          <p class="class-foot">* 2026-11-28 안내 기준</p>
         </div>
-        <ol class="steps">
-          <li>
-            <span class="step-no">1</span>
-            <strong>보호자 동반 · 60분</strong>
-            <span class="step-when">1~3일</span>
-            <p>교실과 놀이실을 둘러보고 선생님과 인사합니다. 보호자가 곁에 있어 안심하고 탐색합니다.</p>
-          </li>
-          <li>
-            <span class="step-no">2</span>
-            <strong>오전 적응</strong>
-            <span class="step-when">4~5일</span>
-            <p>보호자 없이 오전 일과에 참여하고, 오전 간식을 함께 먹은 뒤 하원합니다.</p>
-          </li>
-          <li>
-            <span class="step-no">3</span>
-            <strong>점심까지</strong>
-            <span class="step-when">2주차</span>
-            <p>놀이와 특별활동에 참여하고 점심을 먹은 뒤 하원합니다. 낮잠은 아직 집에서 잡니다.</p>
-          </li>
-          <li>
-            <span class="step-no">4</span>
-            <strong>낮잠까지</strong>
-            <span class="step-when">3주차</span>
-            <p>13시에 눕고 15시에 깨는 낮잠을 함께 지낸 뒤, 오후 간식을 먹고 하원합니다.</p>
-          </li>
-          <li>
-            <span class="step-no">5</span>
-            <strong>종일반</strong>
-            <span class="step-when">3주 이후</span>
-            <p>하원 시간을 조금씩 늘려 종일 일과로 넘어갑니다.</p>
-          </li>
-        </ol>
-        <p class="adapt-note">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-9.6A4.1 4.1 0 0 1 12 7.5a4.1 4.1 0 0 1 7 2.9C19 15.6 12 20 12 20Z"/></svg>
-          애착인형과 이불은 함께 등원해도 좋습니다. <b>실내화는 준비물에서 제외</b>됩니다.
-        </p>
-      </div>
-    </div>
-  </section>
 
-  <!-- ============ FAQ ============ -->
-  <section class="section faq" id="faq">
-    <div class="wrap faq-wrap">
-      <header class="section-head reveal">
-        <p class="eyebrow">FREQUENTLY ASKED · 자주 묻는 질문</p>
-        <h2 class="display">궁금한 것을<br>눌러 보세요.</h2>
-        <p class="section-desc">부모님이 자주 묻는 여섯 가지 질문에 여광의 기준을 담았습니다.</p>
-      </header>
+        <div class="adapt reveal" id="adapt">
+          <div class="sub-head">
+            <h3>3주 · 5단계 적응</h3>
+            <span>처음의 설렘을, 아이의 속도로</span>
+          </div>
+          <p class="adapt-lead">적응은 3주, 다섯 단계로 천천히 이어집니다. 아이가 힘들어하면 그 단계에 더 머물러도 괜찮습니다. 되돌아가는 것은 후퇴가 아니라, 아이에게 맞는 속도를 찾는 일입니다.</p>
+          <ol class="steps">
+            <li><span class="step-no">1</span><div><strong>보호자 동반 · 60분</strong><span class="step-when">1~3일</span><p>교실과 놀이실을 둘러보고 선생님과 인사합니다. 보호자가 곁에 있어 안심하고 탐색합니다.</p></div></li>
+            <li><span class="step-no">2</span><div><strong>오전 적응</strong><span class="step-when">4~5일</span><p>보호자 없이 오전 일과에 참여하고, 오전 간식을 함께 먹은 뒤 하원합니다.</p></div></li>
+            <li><span class="step-no">3</span><div><strong>점심까지</strong><span class="step-when">2주차</span><p>놀이와 특별활동에 참여하고 점심을 먹은 뒤 하원합니다. 낮잠은 아직 집에서 잡니다.</p></div></li>
+            <li><span class="step-no">4</span><div><strong>낮잠까지</strong><span class="step-when">3주차</span><p>13시에 눕고 15시에 깨는 낮잠을 함께 지낸 뒤, 오후 간식을 먹고 하원합니다.</p></div></li>
+            <li><span class="step-no">5</span><div><strong>종일반</strong><span class="step-when">3주 이후</span><p>하원 시간을 조금씩 늘려 종일 일과로 넘어갑니다.</p></div></li>
+          </ol>
+          <p class="adapt-note">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-9.6A4.1 4.1 0 0 1 12 7.5a4.1 4.1 0 0 1 7 2.9C19 15.6 12 20 12 20Z"/></svg>
+            <span>애착인형과 이불은 함께 등원해도 좋습니다. <b>실내화는 준비물에서 제외</b>됩니다.</span>
+          </p>
+        </div>
+      </section>
 
-      <div class="faq-list reveal">
-        <div class="faq-item">
-          <h3>
-            <button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a1" id="faq-q1">
-              <span class="q-mark">Q1</span>
-              <span class="q-text">등하원은 어떻게 하나요? 통학차량도 있나요?</span>
-              <span class="q-icon" aria-hidden="true"></span>
-            </button>
-          </h3>
-          <div class="faq-a" id="faq-a1" role="region" aria-labelledby="faq-q1">
-            <div class="faq-a-inner">
-              <p>여광은 <b>도보 등하원</b>입니다. 통학차량은 운행하지 않습니다. 평일 운영시간은 <b>07:30~19:30</b>이며, 기본보육은 09:00~16:00, 연장보육은 16:00~19:30입니다. 맞벌이 가정도 안심할 수 있도록 이른 아침과 늦은 오후까지 아이를 맞이합니다.</p>
+      <!-- ============ 07 FAQ ============ -->
+      <section class="chap chap--faq" id="faq" data-title="궁금한 것을 눌러 보세요">
+        <header class="chap-head reveal">
+          <p class="kicker"><span class="k-no">07</span><span class="k-sep">/</span><span class="k-en">Frequently Asked</span></p>
+          <h2 class="chap-title">궁금한 것을<br>눌러 보세요.</h2>
+          <p class="chap-lead">부모님이 자주 묻는 여섯 가지 질문에 여광의 기준을 담았습니다.</p>
+        </header>
+
+        <div class="faq-list reveal">
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a1" id="faq-q1">
+                <span class="q-mark">Q1</span>
+                <span class="q-text">등하원은 어떻게 하나요? 통학차량도 있나요?</span>
+                <span class="q-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-a" id="faq-a1" role="region" aria-labelledby="faq-q1">
+              <div class="faq-a-inner">
+                <p>여광은 <b>도보 등하원</b>입니다. 통학차량은 운행하지 않습니다. 평일 운영시간은 <b>07:30~19:30</b>이며, 기본보육은 09:00~16:00, 연장보육은 16:00~19:30입니다. 맞벌이 가정도 안심할 수 있도록 이른 아침과 늦은 오후까지 아이를 맞이합니다.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a2" id="faq-q2">
+                <span class="q-mark">Q2</span>
+                <span class="q-text">적응 기간과 준비물은 어떻게 되나요?</span>
+                <span class="q-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-a" id="faq-a2" role="region" aria-labelledby="faq-q2">
+              <div class="faq-a-inner">
+                <p>적응은 <b>3주 5단계</b>로 진행합니다. 보호자 동반 60분 → 오전 적응 → 점심까지 → 낮잠까지 → 종일반 순으로, 아이의 속도에 맞춰 조절합니다. <b>애착인형과 이불</b>은 함께 등원해도 괜찮고, <b>실내화는 준비물에서 제외</b>됩니다. 자세한 준비물은 입소 안내와 상담 때 안내드립니다.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a3" id="faq-q3">
+                <span class="q-mark">Q3</span>
+                <span class="q-text">급식과 알레르기 관리는 어떻게 하나요?</span>
+                <span class="q-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-a" id="faq-a3" role="region" aria-labelledby="faq-q3">
+              <div class="faq-a-inner">
+                <p>알레르기 유발물질 <b>19종</b>을 확인해, 해당 아이의 음식은 <b>분리 조리</b>하고 <b>대체식</b>을 제공합니다. 입소 때 받은 알레르기 조사서를 기준으로 교실과 조리실이 같은 관리표를 보고 배식 전에 서로 확인합니다.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a4" id="faq-q4">
+                <span class="q-mark">Q4</span>
+                <span class="q-text">약은 어떻게 먹이나요?</span>
+                <span class="q-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-a" id="faq-a4" role="region" aria-labelledby="faq-q4">
+              <div class="faq-a-inner">
+                <p><b>투약의뢰서</b>를 내 주시면 <b>1회분</b>만 투약합니다. 구두 요청만으로는 약을 먹이지 않으며, 처방전이나 약 봉투를 함께 확인합니다. 남은 약은 하원 시 돌려드립니다.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a5" id="faq-q5">
+                <span class="q-mark">Q5</span>
+                <span class="q-text">알림장과 상담은 어떻게 이루어지나요?</span>
+                <span class="q-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-a" id="faq-a5" role="region" aria-labelledby="faq-q5">
+              <div class="faq-a-inner">
+                <p><b>매일 알림장</b>으로 아이의 하루를 전해 드립니다. 상담은 <b>학기당 1회 정기 상담</b>과 함께, 필요할 때 언제든 <b>수시 상담</b>으로 이야기 나눌 수 있습니다. 사진과 활동 기록은 키즈노트에서도 확인하실 수 있습니다.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a6" id="faq-q6">
+                <span class="q-mark">Q6</span>
+                <span class="q-text">연장보육과 입소 대기는 어떻게 신청하나요?</span>
+                <span class="q-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-a" id="faq-a6" role="region" aria-labelledby="faq-q6">
+              <div class="faq-a-inner">
+                <p>연장보육은 <b>16:00~19:30</b>에 운영하며, 필요 여부에 따라 신청합니다. 입소를 원하시면 <b>아이사랑(childcare.go.kr)</b>에서 ‘여성의광장어린이집’을 검색해 등록대기를 신청해 주세요. 궁금한 점은 <a href="tel:0328196077">032-819-6077</a>로 편하게 문의하실 수 있습니다.</p>
+              </div>
             </div>
           </div>
         </div>
+      </section>
 
-        <div class="faq-item">
-          <h3>
-            <button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a2" id="faq-q2">
-              <span class="q-mark">Q2</span>
-              <span class="q-text">적응 기간과 준비물은 어떻게 되나요?</span>
-              <span class="q-icon" aria-hidden="true"></span>
-            </button>
-          </h3>
-          <div class="faq-a" id="faq-a2" role="region" aria-labelledby="faq-q2">
-            <div class="faq-a-inner">
-              <p>적응은 <b>3주 5단계</b>로 진행합니다. 보호자 동반 60분 → 오전 적응 → 점심까지 → 낮잠까지 → 종일반 순으로, 아이의 속도에 맞춰 조절합니다. <b>애착인형과 이불</b>은 함께 등원해도 괜찮고, <b>실내화는 준비물에서 제외</b>됩니다. 자세한 준비물은 입소 안내와 상담 때 안내드립니다.</p>
-            </div>
-          </div>
+      <!-- ============ 08 VISIT / ADMISSION ============ -->
+      <section class="chap chap--visit" id="visit" data-title="여광을 직접 만나보세요">
+        <header class="chap-head reveal">
+          <p class="kicker"><span class="k-no">08</span><span class="k-sep">/</span><span class="k-en">Admission &amp; Visit</span></p>
+          <h2 class="chap-title">여광을 직접<br>만나보세요.</h2>
+          <p class="chap-lead">아이가 하루를 보낼 곳이니, 천천히 둘러보시고 편안하게 이야기 나눠 주세요.</p>
+        </header>
+
+        <dl class="info reveal">
+          <div><dt>주소</dt><dd>인천광역시 연수구 앵고개로 183 <span>동춘동</span></dd></div>
+          <div><dt>전화</dt><dd><a href="tel:0328196077">032-819-6077</a></dd></div>
+          <div><dt>운영시간</dt><dd>평일 07:30 ~ 19:30 <span>기본보육 09:00~16:00 · 연장보육 16:00~19:30</span></dd></div>
+          <div><dt>반 구성</dt><dd>씨앗 · 새싹 · 나무 · 꽃잎 · 열매 · 장애통합 <span>만 0세 ~ 만 5세, 6개 반</span></dd></div>
+          <div><dt>등하원</dt><dd>도보 등하원 <span>통학차량 미운행</span></dd></div>
+        </dl>
+
+        <div class="links reveal">
+          <a href="https://map.naver.com/p/search/%EC%9D%B8%EC%B2%9C%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%97%B0%EC%88%98%EA%B5%AC%20%EC%95%B5%EA%B3%A0%EA%B0%9C%EB%A1%9C%20183" target="_blank" rel="noopener">
+            <span><span class="lk-k">Naver Map</span><span class="lk-t">네이버 지도에서 길 찾기</span><span class="lk-sub">인천광역시 연수구 앵고개로 183</span></span>
+            <span class="lk-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a href="https://www.instagram.com/womankids_ys/" target="_blank" rel="noopener">
+            <span><span class="lk-k">Instagram</span><span class="lk-t">여광의 하루, 인스타그램</span><span class="lk-sub">@womankids_ys</span></span>
+            <span class="lk-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a href="https://blog.naver.com/8196077" target="_blank" rel="noopener">
+            <span><span class="lk-k">Naver Blog</span><span class="lk-t">여광 이야기, 네이버 블로그</span><span class="lk-sub">blog.naver.com/8196077</span></span>
+            <span class="lk-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a href="https://www.childcare.go.kr/" target="_blank" rel="noopener">
+            <span><span class="lk-k">Childcare</span><span class="lk-t">아이사랑 등록대기 신청</span><span class="lk-sub">childcare.go.kr 에서 ‘여성의광장어린이집’ 검색</span></span>
+            <span class="lk-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a href="https://ehjt222-dotcom.github.io/womankids-ys/" target="_blank" rel="noopener">
+            <span><span class="lk-k">All-in-one</span><span class="lk-t">여광 종합 홈페이지</span><span class="lk-sub">입학 안내·소식·자료를 한곳에서</span></span>
+            <span class="lk-arrow" aria-hidden="true">↗</span>
+          </a>
         </div>
+      </section>
 
-        <div class="faq-item">
-          <h3>
-            <button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a3" id="faq-q3">
-              <span class="q-mark">Q3</span>
-              <span class="q-text">급식과 알레르기 관리는 어떻게 하나요?</span>
-              <span class="q-icon" aria-hidden="true"></span>
-            </button>
-          </h3>
-          <div class="faq-a" id="faq-a3" role="region" aria-labelledby="faq-q3">
-            <div class="faq-a-inner">
-              <p>알레르기 유발물질 <b>19종</b>을 확인해, 해당 아이의 음식은 <b>분리 조리</b>하고 <b>대체식</b>을 제공합니다. 입소 때 받은 알레르기 조사서를 기준으로 교실과 조리실이 같은 관리표를 보고 배식 전에 서로 확인합니다.</p>
-            </div>
-          </div>
-        </div>
+      <!-- ============ FOOTER ============ -->
+      <footer class="site-foot">
+        <p class="foot-quote">“다름이 어우러져 함께 자라는 곳.”</p>
+        <p class="foot-brand">국공립 여성의광장어린이집 <span>· 원장 배희정</span></p>
+        <p class="foot-meta">인천광역시 연수구 앵고개로 183 (동춘동) · 032-819-6077 · 평일 07:30 ~ 19:30</p>
+        <p class="foot-copy">© 국공립 여성의광장어린이집. 다름이 어우러져 함께 자라는 곳.</p>
+      </footer>
 
-        <div class="faq-item">
-          <h3>
-            <button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a4" id="faq-q4">
-              <span class="q-mark">Q4</span>
-              <span class="q-text">약은 어떻게 먹이나요?</span>
-              <span class="q-icon" aria-hidden="true"></span>
-            </button>
-          </h3>
-          <div class="faq-a" id="faq-a4" role="region" aria-labelledby="faq-q4">
-            <div class="faq-a-inner">
-              <p><b>투약의뢰서</b>를 내 주시면 <b>1회분</b>만 투약합니다. 구두 요청만으로는 약을 먹이지 않으며, 처방전이나 약 봉투를 함께 확인합니다. 남은 약은 하원 시 돌려드립니다.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <h3>
-            <button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a5" id="faq-q5">
-              <span class="q-mark">Q5</span>
-              <span class="q-text">알림장과 상담은 어떻게 이루어지나요?</span>
-              <span class="q-icon" aria-hidden="true"></span>
-            </button>
-          </h3>
-          <div class="faq-a" id="faq-a5" role="region" aria-labelledby="faq-q5">
-            <div class="faq-a-inner">
-              <p><b>매일 알림장</b>으로 아이의 하루를 전해 드립니다. 상담은 <b>학기당 1회 정기 상담</b>과 함께, 필요할 때 언제든 <b>수시 상담</b>으로 이야기 나눌 수 있습니다. 사진과 활동 기록은 키즈노트에서도 확인하실 수 있습니다.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <h3>
-            <button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a6" id="faq-q6">
-              <span class="q-mark">Q6</span>
-              <span class="q-text">연장보육과 입소 대기는 어떻게 신청하나요?</span>
-              <span class="q-icon" aria-hidden="true"></span>
-            </button>
-          </h3>
-          <div class="faq-a" id="faq-a6" role="region" aria-labelledby="faq-q6">
-            <div class="faq-a-inner">
-              <p>연장보육은 <b>16:00~19:30</b>에 운영하며, 필요 여부에 따라 신청합니다. 입소를 원하시면 <b>아이사랑(childcare.go.kr)</b>에서 ‘여성의광장어린이집’을 검색해 등록대기를 신청해 주세요. 궁금한 점은 <a href="tel:0328196077">032-819-6077</a>로 편하게 문의하실 수 있습니다.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ VISIT ============ -->
-  <section class="section visit" id="visit">
-    <div class="wrap">
-      <header class="section-head reveal">
-        <p class="eyebrow">VISIT YEOGWANG · 오시는 길</p>
-        <h2 class="display">여광을 직접<br>만나보세요.</h2>
-        <p class="section-desc">아이가 하루를 보낼 곳이니, 천천히 둘러보시고 편안하게 이야기 나눠 주세요.</p>
-      </header>
-
-      <div class="visit-grid">
-        <div class="visit-info reveal">
-          <dl class="info-list">
-            <div>
-              <dt>주소</dt>
-              <dd>인천광역시 연수구 앵고개로 183 <span>(동춘동)</span></dd>
-            </div>
-            <div>
-              <dt>전화</dt>
-              <dd><a href="tel:0328196077">032-819-6077</a></dd>
-            </div>
-            <div>
-              <dt>운영시간</dt>
-              <dd>평일 07:30 ~ 19:30 <span>기본보육 09:00~16:00 · 연장보육 16:00~19:30</span></dd>
-            </div>
-            <div>
-              <dt>반 구성</dt>
-              <dd>씨앗 · 새싹 · 나무 · 꽃잎 · 열매 · 장애통합 <span>만 0세 ~ 만 5세, 6개 반</span></dd>
-            </div>
-            <div>
-              <dt>등하원</dt>
-              <dd>도보 등하원 <span>통학차량 미운행</span></dd>
-            </div>
-          </dl>
-
-          <div class="visit-links">
-            <a class="link-card" href="https://map.naver.com/p/search/%EC%9D%B8%EC%B2%9C%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%97%B0%EC%88%98%EA%B5%AC%20%EC%95%B5%EA%B3%A0%EA%B0%9C%EB%A1%9C%20183" target="_blank" rel="noopener">
-              <span class="lc-k">NAVER MAP</span>
-              <span class="lc-t">네이버 지도에서 길 찾기 <span class="arrow" aria-hidden="true">↗</span></span>
-            </a>
-            <a class="link-card" href="https://www.instagram.com/womankids_ys/" target="_blank" rel="noopener">
-              <span class="lc-k">INSTAGRAM</span>
-              <span class="lc-t">여광의 하루, 인스타그램 <span class="arrow" aria-hidden="true">↗</span></span>
-            </a>
-            <a class="link-card" href="https://blog.naver.com/8196077" target="_blank" rel="noopener">
-              <span class="lc-k">NAVER BLOG</span>
-              <span class="lc-t">여광 이야기, 네이버 블로그 <span class="arrow" aria-hidden="true">↗</span></span>
-            </a>
-            <a class="link-card" href="https://www.childcare.go.kr/" target="_blank" rel="noopener">
-              <span class="lc-k">CHILDCARE</span>
-              <span class="lc-t">아이사랑 등록대기 신청 <span class="arrow" aria-hidden="true">↗</span></span>
-            </a>
-            <a class="link-card" href="https://ehjt222-dotcom.github.io/womankids-ys/" target="_blank" rel="noopener">
-              <span class="lc-k">ALL-IN-ONE</span>
-              <span class="lc-t">여광 종합 홈페이지 <span class="arrow" aria-hidden="true">↗</span></span>
-            </a>
-          </div>
-        </div>
-
-        <div class="visit-map reveal" style="--d:.1s">
-          <div class="map-frame">
-            <img src="assets/album-yard.jpg" alt="여성의광장어린이집 마당과 주변 풍경" width="1000" height="750" loading="lazy" decoding="async">
-            <div class="map-pin">
-              <span class="pin-dot" aria-hidden="true"></span>
-              <span>국공립 여성의광장어린이집<br><small>인천 연수구 앵고개로 183</small></span>
-            </div>
-          </div>
-          <a class="btn btn-primary map-btn" href="https://map.naver.com/p/search/%EC%9D%B8%EC%B2%9C%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%97%B0%EC%88%98%EA%B5%AC%20%EC%95%B5%EA%B3%A0%EA%B0%9C%EB%A1%9C%20183" target="_blank" rel="noopener">네이버 지도로 길 찾기 <span class="arrow" aria-hidden="true">↗</span></a>
-        </div>
-      </div>
-    </div>
-  </section>
+    </div><!-- /.story -->
+  </div><!-- /.split -->
 
 </main>
 
-<footer class="site-footer">
-  <div class="wrap footer-inner">
-    <div class="footer-brand">
-      <span class="brand-mark small" aria-hidden="true">
-        <svg viewBox="0 0 40 40" width="26" height="26" fill="none">
-          <circle cx="20" cy="20" r="6.2" fill="#C46F4B"/>
-          <g stroke="#FBF8F1" stroke-width="1.7" stroke-linecap="round">
-            <path d="M20 5.5v4.2M20 30.3v4.2M5.5 20h4.2M30.3 20h4.2M9.8 9.8l3 3M27.2 27.2l3 3M30.2 9.8l-3 3M12.8 27.2l-3 3"/>
-          </g>
-        </svg>
-      </span>
-      <p>국공립 여성의광장어린이집 <span>· 원장 배희정</span></p>
-    </div>
-    <p class="footer-meta">인천광역시 연수구 앵고개로 183 · 032-819-6077 · 평일 07:30~19:30</p>
-    <p class="footer-copy">© 국공립 여성의광장어린이집. 다름이 어우러져 함께 자라는 곳.</p>
-  </div>
-</footer>
+<!-- ============ FLOATING CONTROLS ============ -->
+<div class="fabs">
+  <button class="fab fab-music" id="musicBtn" type="button" aria-pressed="false" aria-label="원가 재생">
+    <span class="fab-ico" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5.5l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="15.5" r="2.5"/></svg>
+    </span>
+    <span class="fab-label" id="musicLabel">원가 재생</span>
+  </button>
+  <a class="fab fab-consult" href="#visit">입소 상담 <span aria-hidden="true">↗</span></a>
+</div>
+
+<audio id="bgm" src="assets/womankids-song.mp3" loop preload="none"></audio>
 
 <script src="script.js" defer></script>
 </body>

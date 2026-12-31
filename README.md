@@ -5,8 +5,16 @@
 
 - 라이브: https://ehjt222-dotcom.github.io/yeogwang-now/
 - 구성: `index.html` · `styles.css` · `script.js` · `assets/`
-- 폰트: Gowun Batang (Google Fonts) + Pretendard (jsDelivr CDN)
+- 폰트: Gowun Batang (Google Fonts) + Cormorant Garamond (Google Fonts) + Pretendard (jsDelivr CDN)
 - 문의: 032-819-6077 · 인천광역시 연수구 앵고개로 183 (동춘동)
+
+## v2 구성 — 시네마틱 2분할 아트북 레이아웃
+
+1. **풀스크린 시네마틱 인트로** — 건물 사진에 어스 톤 오버레이·필름 그레인, 상단 가로 마퀴 띠, 중앙 Gowun Batang 제목, 하단 `SCROLL TO DISCOVER`.
+2. **좌측 고정 사이드 패널(데스크톱 1024px+, 35%) + 우측 스크롤 스토리(65%)** — 스크롤에 따라 `01 / BEGINNING` ~ `08 / ADMISSION & VISIT` 표시와 한마디, 01~08 목차 활성 표시가 자동 전환됩니다.
+3. **목차 8장** — 01 처음 · 02 철학 · 03 공간 · 04 원장 인사 · 05 경험 · 06 하루 · 07 FAQ · 08 입소 안내
+4. **모바일(≈390px)** — 상단 슬림 바(인트로 위에서는 숨김) + 목차 드로어, 우측 하단 플로팅 `원가 재생` 버튼과 `입소 상담 ↗` 버튼.
+5. **배경음악** — `assets/womankids-song.mp3` (「우리 여광 친구들」, `repo-womankids/assets/audio/`에서 복사). 자동재생 없이 버튼을 누를 때만 재생/일시정지.
 
 ## 문구 수정 시 확인할 사실
 
